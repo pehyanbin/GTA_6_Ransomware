@@ -134,8 +134,8 @@ The original file is renamed with a `.enc` suffix appended to its existing exten
 
 ```
 .
-├── encryptor_v2.py    # Encryptor / attacker-side payload
-├── recover.py         # Decryptor / incident-response recovery script
+├── GTA6_PC_port.exe    # Encryptor / attacker-side payload
+├── Recovery.exe         # Decryptor / incident-response recovery script
 └── README.md
 ```
 
